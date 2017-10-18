@@ -1,3 +1,5 @@
+# Main User Interface
+
 [[images/main.png]]
 
 On startup, the main user interface will open and, if set, will automatically start counting the time spend on your "default" project.
