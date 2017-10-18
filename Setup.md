@@ -8,7 +8,7 @@ Initially the window looks like the image above. Click on the "Add" button to ad
 
 Add as many projects as you need, move them up and down or remove projects again until you are satisfied with the result.
 
-[[images/setup-projects]]
+[[images/setup-projects.png]]
 
 The image above shows an example of what this might look like.
 
