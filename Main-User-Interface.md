@@ -17,7 +17,7 @@ The main menu structure is given below:
   - `Settings`: The settings dialog where projects are added and deleted.
 - `Help`
   - `Online help`: Opens this Wiki on the GitHub repository.
-  ` `About`: Shows information about Timesheetinator.
+  ` `About`: Shows information about Timekeeper.
 
 ## Exit and start
-There is no need to remember to save at any point. Timesheetinator will automatically keep track of the recorded time and restore the values even if you close and re-open it.
+There is no need to remember to save at any point. Timekeeper will automatically keep track of the recorded time and restore the values even if you close and re-open it.
