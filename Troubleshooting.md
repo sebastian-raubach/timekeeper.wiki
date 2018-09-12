@@ -11,6 +11,6 @@ Depending on your operating system, the exact location of `<user.home>` may vary
 - Windows: Type `%userprofile%` into the address bar in the Windows Explorer.
 - Linux: Navigate to `~`
 
-The database file is called `timesheetinator.db`. Advanced users can try and investigate the content of this file. Renaming the file will force Timesheetinator to create a new (empty) file when you run it next.
+The database file is called `timekeeper.db`. Advanced users can try and investigate the content of this file. Renaming the file will force Timekeeper to create a new (empty) file when you run it next.
 
-In any case, make sure to take a backup before interacting with the file and also make sure that Timesheetinator is not running.
+In any case, make sure to take a backup before interacting with the file and also make sure that Timekeeper is not running.
